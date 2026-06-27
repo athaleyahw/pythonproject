@@ -2,10 +2,12 @@ from PIL import Image, ImageFilter
 
 img1 = Image.open("photos/beach.jpg")
 img1.show()
+img1.save("photos.save/beach_copy.jpg")
 
 img2 = Image.open("photos/fruit.jpg")
 img2 = img2.resize((300,300))
 img2.show()
+img2.save("photos.save/fruit_copy.jpg")
 
 img3 = Image.open("photos/googlephoto.png")
 img3 = img3.rotate(90)
